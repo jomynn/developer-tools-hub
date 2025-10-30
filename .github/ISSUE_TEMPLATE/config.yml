@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Questions & Discussions
+    url: https://github.com/YOUR_USERNAME/developer-tools-hub/discussions
+    about: Ask questions and discuss ideas with the community
+  - name: 📚 Documentation
+    url: https://github.com/YOUR_USERNAME/developer-tools-hub#readme
+    about: Read the documentation for setup and usage guides
+  - name: 🚀 Deployment Help
+    url: https://github.com/YOUR_USERNAME/developer-tools-hub/blob/main/DEPLOYMENT.md
+    about: Get help with deploying the application

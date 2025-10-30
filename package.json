@@ -1,0 +1,30 @@
+{
+  "name": "developer-tools-hub",
+  "version": "1.0.0",
+  "description": "Full-stack Developer Tools Hub with JSON formatter, SQL formatter, API visualizer, and Base64 encoder/decoder",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "build": "npm run build:frontend && npm run build:backend",
+    "build:frontend": "cd frontend && npm run build",
+    "build:backend": "cd backend && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "developer-tools",
+    "json-formatter",
+    "sql-formatter",
+    "base64",
+    "api-visualizer"
+  ],
+  "author": "",
+  "license": "MIT"
+}
