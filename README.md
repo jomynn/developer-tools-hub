@@ -395,8 +395,8 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ## 📞 Contact
 
-- **GitHub**: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- **Email**: your.email@example.com
+- **GitHub**: [@jomunn](https://github.com/jomynn)
+- **Email**: jomy.nn@gmail.com
 
 ---
 
