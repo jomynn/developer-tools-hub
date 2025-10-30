@@ -344,9 +344,9 @@ See **[CONTRIBUTING.md](./CONTRIBUTING.md)** for detailed guidelines.
 
 Found a bug or have a feature idea?
 
-- **Bug Reports**: [Open an issue](https://github.com/YOUR_USERNAME/developer-tools-hub/issues)
-- **Feature Requests**: [Open an issue](https://github.com/YOUR_USERNAME/developer-tools-hub/issues)
-- **Questions**: [Discussions](https://github.com/YOUR_USERNAME/developer-tools-hub/discussions)
+- **Bug Reports**: [Open an issue](https://github.com/jomynn/developer-tools-hub/issues)
+- **Feature Requests**: [Open an issue](https://github.com/jomynn/developer-tools-hub/issues)
+- **Questions**: [Discussions](https://github.com/jomynn/developer-tools-hub/discussions)
 
 ---
 
